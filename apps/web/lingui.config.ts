@@ -1,10 +1,6 @@
-import { defineConfig } from '@lingui/cli';
-import { formatter } from '@lingui/format-po';
-
 export default defineConfig({
   sourceLocale: 'en',
-  locales: ['ar', 'de', 'en', 'es', 'fr', 'it', 'uk', 'vi', 'zh'],
-  // PO for translators (D96, Weblate). No line numbers, so catalogues don't churn on every edit.
+  locales: ['ar', 'de', 'en', 'es', 'fr', 'it', 'ru', 'uk', 'vi', 'zh'],
   format: formatter({ lineNumbers: false }),
   catalogs: [
     {

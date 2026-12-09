@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+#: src/routes/_app/settings.location.$id.general.tsx
+msgid "Location name"
+msgstr "Название местоположения"
+
+#: src/routes/_app/settings.location.$id.general.tsx
+msgid "Renamed to {trimmed}"
+msgstr "Переименовано в {trimmed}"
+
+#: src/components/home/checklist.tsx
+msgid "Set up email"
+msgstr "Настроить электронную почту"
+
+#: src/components/capture/place-chip.tsx
+#: src/components/capture/recognised.tsx
+msgid "a box"
+msgstr "коробка"
+
+#: src/components/registries/registry-page.tsx
+msgid "A contact, without a Kept account"
+msgstr "Контакт без учётной записи Kept"
+
+#: src/components/inbox/inbox-list.tsx
+msgid "A thing needs a name."
+msgstr "Вещи нужно присвоить название."
+
+#: src/components/ui/button.tsx
+msgid "Add"
+msgstr "Добавить"
+
+#: src/components/ui/button.tsx
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/components/ui/button.tsx
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/components/ui/button.tsx
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/components/ui/button.tsx
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/components/ui/button.tsx
+msgid "Edit"
+msgstr "Изменить"
+
+#: src/components/ui/button.tsx
+msgid "Search"
+msgstr "Поиск"
